@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Caimaneros Stats</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+
+    <div class="card">
+        <h2>⚽ Nuevo Equipo</h2>
+        <input type="text" id="nombre_nuevo_equipo" placeholder="Nombre del Equipo">
+        <button id="btn-crear-equipo" class="btn-blue">Crear Equipo</button>
+    </div>
+
+    <div class="card">
+        <h2>📝 Acta de Partido</h2>
+        
+        <label>Equipo Local</label>
+        <select id="local"></select>
+        <input type="number" id="goles_local" placeholder="0" min="0">
+
+        <label>Equipo Visitante</label>
+        <select id="visitante"></select>
+        <input type="number" id="goles_visitante" placeholder="0" min="0">
+
+        <button id="btn-registrar" class="btn-green">Registrar Resultado</button>
+        
+        <a href="/">← Volver a la Tabla</a>
+    </div>
+
+    <script src="/static/js/admin.js"></script>
+</body>
+</html>
